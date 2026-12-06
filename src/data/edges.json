@@ -1,0 +1,412 @@
+[
+  {
+    "a": "angel",
+    "b": "christmas_tree",
+    "reason": "An angel traditionally tops the Christmas tree."
+  },
+  {
+    "a": "angel",
+    "b": "star",
+    "reason": "Angel and star are the two classic tree toppers."
+  },
+  {
+    "a": "bauble",
+    "b": "christmas_tree",
+    "reason": "Baubles hang from the branches of the Christmas tree."
+  },
+  {
+    "a": "bauble",
+    "b": "tinsel",
+    "reason": "Baubles and tinsel are the shiny staples of tree decorating."
+  },
+  {
+    "a": "brussels_sprouts",
+    "b": "turkey",
+    "reason": "Sprouts are the traditional side dish for the Christmas turkey."
+  },
+  {
+    "a": "candy_cane",
+    "b": "christmas_tree",
+    "reason": "Candy canes are hung on the tree as decorations."
+  },
+  {
+    "a": "candy_cane",
+    "b": "gingerbread",
+    "reason": "Candy canes decorate gingerbread houses and men."
+  },
+  {
+    "a": "candy_cane",
+    "b": "stocking",
+    "reason": "A candy cane is a classic stocking filler."
+  },
+  {
+    "a": "carrot",
+    "b": "reindeer",
+    "reason": "Children leave carrots out for the reindeer on Christmas Eve."
+  },
+  {
+    "a": "carrot",
+    "b": "snowman",
+    "reason": "A carrot makes the snowman's nose."
+  },
+  {
+    "a": "christmas_pudding",
+    "b": "holly",
+    "reason": "A sprig of holly is stuck in the top of the pudding."
+  },
+  {
+    "a": "christmas_pudding",
+    "b": "mince_pie",
+    "reason": "Pudding and mince pie are both fruity Christmas puddings."
+  },
+  {
+    "a": "christmas_pudding",
+    "b": "yule_log",
+    "reason": "Pudding and yule log are both traditional Christmas desserts."
+  },
+  {
+    "a": "christmas_tree",
+    "b": "fairy_lights",
+    "reason": "Fairy lights are wound round the Christmas tree."
+  },
+  {
+    "a": "christmas_tree",
+    "b": "mistletoe",
+    "reason": "Mistletoe is hung alongside the tree as seasonal greenery."
+  },
+  {
+    "a": "christmas_tree",
+    "b": "present",
+    "reason": "Presents are piled under the Christmas tree."
+  },
+  {
+    "a": "christmas_tree",
+    "b": "star",
+    "reason": "A star sits on top of the tree, echoing the Star of Bethlehem."
+  },
+  {
+    "a": "christmas_tree",
+    "b": "tinsel",
+    "reason": "Tinsel is draped around the tree."
+  },
+  {
+    "a": "cracker",
+    "b": "turkey",
+    "reason": "Crackers are pulled at the Christmas dinner table."
+  },
+  {
+    "a": "cranberry_sauce",
+    "b": "turkey",
+    "reason": "Cranberry sauce is the traditional accompaniment to turkey."
+  },
+  {
+    "a": "elf",
+    "b": "mrs_claus",
+    "reason": "Mrs Claus works alongside the elves at the North Pole."
+  },
+  {
+    "a": "elf",
+    "b": "present",
+    "reason": "Elves make the presents in Santa's workshop."
+  },
+  {
+    "a": "elf",
+    "b": "santa",
+    "reason": "Elves are Santa's helpers."
+  },
+  {
+    "a": "fireplace",
+    "b": "santa",
+    "reason": "Santa arrives down the chimney into the fireplace."
+  },
+  {
+    "a": "fireplace",
+    "b": "stocking",
+    "reason": "Stockings are hung from the mantel above the fireplace."
+  },
+  {
+    "a": "gingerbread",
+    "b": "mince_pie",
+    "reason": "Gingerbread and mince pies are baked Christmas treats."
+  },
+  {
+    "a": "gingerbread",
+    "b": "mulled_wine",
+    "reason": "Gingerbread and mulled wine share the same warming spices."
+  },
+  {
+    "a": "gingerbread",
+    "b": "mrs_claus",
+    "reason": "Mrs Claus is often depicted baking cookies, including gingerbread."
+  },
+  {
+    "a": "holly",
+    "b": "mistletoe",
+    "reason": "Holly and mistletoe are the two traditional Christmas plants."
+  },
+  {
+    "a": "mince_pie",
+    "b": "santa",
+    "reason": "A mince pie is left out for Santa on Christmas Eve."
+  },
+  {
+    "a": "mince_pie",
+    "b": "sherry",
+    "reason": "Mince pies are served with a glass of sherry."
+  },
+  {
+    "a": "mrs_claus",
+    "b": "santa",
+    "reason": "Mrs Claus is Santa's wife."
+  },
+  {
+    "a": "present",
+    "b": "ribbon",
+    "reason": "Ribbon ties up a wrapped present."
+  },
+  {
+    "a": "present",
+    "b": "santa",
+    "reason": "Santa delivers the presents."
+  },
+  {
+    "a": "present",
+    "b": "sleigh",
+    "reason": "Santa's sleigh carries the presents."
+  },
+  {
+    "a": "present",
+    "b": "stocking",
+    "reason": "Small presents are tucked into stockings."
+  },
+  {
+    "a": "reindeer",
+    "b": "sleigh",
+    "reason": "Reindeer pull the sleigh."
+  },
+  {
+    "a": "reindeer",
+    "b": "snow",
+    "reason": "Reindeer live and roam in the snowy north."
+  },
+  {
+    "a": "ribbon",
+    "b": "christmas_tree",
+    "reason": "Ribbon garlands dress the Christmas tree."
+  },
+  {
+    "a": "santa",
+    "b": "sherry",
+    "reason": "A glass of sherry is left out for Santa."
+  },
+  {
+    "a": "santa",
+    "b": "sleigh",
+    "reason": "Santa travels in a sleigh."
+  },
+  {
+    "a": "santa",
+    "b": "stocking",
+    "reason": "Santa fills the stockings overnight."
+  },
+  {
+    "a": "snow",
+    "b": "snowman",
+    "reason": "A snowman is built from snow."
+  },
+  {
+    "a": "stuffing",
+    "b": "turkey",
+    "reason": "Stuffing goes inside or alongside the turkey."
+  },
+  {
+    "a": "sherry",
+    "b": "mulled_wine",
+    "reason": "Sherry and mulled wine are both warming festive drinks."
+  },
+  {
+    "a": "fireplace",
+    "b": "yule_log",
+    "reason": "A yule log is burned in the fireplace."
+  },
+  {
+    "a": "sleigh",
+    "b": "snow",
+    "reason": "Sleighs glide over the snow."
+  },
+  {
+    "a": "sherry",
+    "b": "christmas_pudding",
+    "reason": "A splash of sherry is often added to the Christmas pudding."
+  },
+  {
+    "a": "carrot",
+    "b": "turkey",
+    "reason": "Roast carrots are a classic Christmas dinner side."
+  },
+  {
+    "a": "mulled_wine",
+    "b": "orange",
+    "reason": "Orange slices or peel flavour mulled wine."
+  },
+  {
+    "a": "cranberry_sauce",
+    "b": "orange",
+    "reason": "Orange zest adds a citrus note to cranberry sauce."
+  },
+  {
+    "a": "orange",
+    "b": "stocking",
+    "reason": "An orange is a traditional Christmas stocking filler."
+  },
+  {
+    "a": "brussels_sprouts",
+    "b": "roasted_chestnuts",
+    "reason": "Roasted chestnuts are tossed with Brussels sprouts as a Christmas side."
+  },
+  {
+    "a": "roasted_chestnuts",
+    "b": "stuffing",
+    "reason": "Roasted chestnuts can be chopped into chestnut stuffing."
+  },
+  {
+    "a": "fireplace",
+    "b": "roasted_chestnuts",
+    "reason": "Chestnuts can be roasted over an open fire."
+  },
+  {
+    "a": "festive_wreath",
+    "b": "holly",
+    "reason": "Holly sprigs are woven into festive wreaths."
+  },
+  {
+    "a": "festive_wreath",
+    "b": "ribbon",
+    "reason": "A ribbon bow can finish a festive wreath."
+  },
+  {
+    "a": "mistletoe",
+    "b": "ribbon",
+    "reason": "A ribbon bow can be used to hang mistletoe."
+  },
+  {
+    "a": "fairy_lights",
+    "b": "festive_wreath",
+    "reason": "Fairy lights can be woven through a festive wreath."
+  },
+  {
+    "a": "angel",
+    "b": "christmas_song",
+    "reason": "Angels announce the birth in Hark! The Herald Angels Sing."
+  },
+  {
+    "a": "christmas_song",
+    "b": "snowman",
+    "reason": "Frosty the Snowman is a Christmas song about a snowman coming to life."
+  },
+  {
+    "a": "christmas_song",
+    "b": "jingle_bells",
+    "reason": "Jingle Bells is the title of a Christmas song."
+  },
+  {
+    "a": "jingle_bells",
+    "b": "sleigh",
+    "reason": "Sleigh bells jingle as the sleigh moves."
+  },
+  {
+    "a": "festive_wreath",
+    "b": "jingle_bells",
+    "reason": "A bell tied to a door wreath can jingle when the door opens."
+  },
+  {
+    "a": "mince_pie",
+    "b": "orange",
+    "reason": "Mincemeat in mince pies can contain candied orange peel."
+  },
+  {
+    "a": "christmas_pudding",
+    "b": "orange",
+    "reason": "Christmas pudding can contain candied orange peel."
+  },
+  {
+    "a": "bauble",
+    "b": "ribbon",
+    "reason": "A ribbon loop can hang a bauble from a branch."
+  },
+  {
+    "a": "festive_wreath",
+    "b": "tinsel",
+    "reason": "Tinsel can be wrapped around a festive wreath as a garland."
+  },
+  {
+    "a": "angel",
+    "b": "baby_jesus",
+    "reason": "Angels announce the birth of Jesus."
+  },
+  {
+    "a": "baby_jesus",
+    "b": "wise_men",
+    "reason": "The Wise Men bring gifts to Baby Jesus."
+  },
+  {
+    "a": "star",
+    "b": "wise_men",
+    "reason": "The Wise Men follow the Star of Bethlehem."
+  },
+  {
+    "a": "brussels_sprouts",
+    "b": "carrot",
+    "reason": "Carrots and sprouts are served together as vegetable sides at Christmas dinner."
+  },
+  {
+    "a": "baby_jesus",
+    "b": "christmas_song",
+    "reason": "Away in a Manger is a Christmas carol about Baby Jesus."
+  },
+  {
+    "a": "christmas_song",
+    "b": "wise_men",
+    "reason": "We Three Kings is a Christmas carol about the Wise Men."
+  },
+  {
+    "a": "present",
+    "b": "wise_men",
+    "reason": "The Wise Men bring presents to Baby Jesus."
+  },
+  {
+    "a": "christmas_film",
+    "b": "elf",
+    "reason": "Buddy grows up among Santa's elves in the Christmas film Elf."
+  },
+  {
+    "a": "christmas_film",
+    "b": "snowman",
+    "reason": "A snowman comes to life in the Christmas film The Snowman."
+  },
+  {
+    "a": "christmas_film",
+    "b": "polar_express",
+    "reason": "The Polar Express is a Christmas film."
+  },
+  {
+    "a": "jingle_bells",
+    "b": "polar_express",
+    "reason": "A jingling sleigh bell is the first gift of Christmas in The Polar Express."
+  },
+  {
+    "a": "christmas_film",
+    "b": "christmas_song",
+    "reason": "A Christmas carol is a song, and A Christmas Carol is the title of several Christmas films."
+  },
+  {
+    "a": "paper_crown",
+    "b": "cracker",
+    "reason": "Paper crowns are found inside Christmas crackers."
+  },
+  {
+    "a": "paper_crown",
+    "b": "wise_men",
+    "reason": "Paper crowns are worn by the Wise Men in nativity plays."
+  }
+]

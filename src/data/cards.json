@@ -1,0 +1,212 @@
+[
+  {
+    "id": "santa",
+    "name": "Santa",
+    "emoji": "🎅"
+  },
+  {
+    "id": "mrs_claus",
+    "name": "Mrs Claus",
+    "emoji": "🤶"
+  },
+  {
+    "id": "elf",
+    "name": "Elf",
+    "emoji": "🧝"
+  },
+  {
+    "id": "reindeer",
+    "name": "Reindeer",
+    "emoji": "🦌"
+  },
+  {
+    "id": "sleigh",
+    "name": "Sleigh",
+    "emoji": "🛷"
+  },
+  {
+    "id": "present",
+    "name": "Present",
+    "emoji": "🎁"
+  },
+  {
+    "id": "ribbon",
+    "name": "Ribbon",
+    "emoji": "🎀"
+  },
+  {
+    "id": "stocking",
+    "name": "Stocking",
+    "emoji": "🧦"
+  },
+  {
+    "id": "fireplace",
+    "name": "Fireplace",
+    "emoji": "🔥"
+  },
+  {
+    "id": "christmas_tree",
+    "name": "Christmas Tree",
+    "emoji": "🎄"
+  },
+  {
+    "id": "bauble",
+    "name": "Bauble",
+    "emoji": "🔴"
+  },
+  {
+    "id": "tinsel",
+    "name": "Tinsel",
+    "emoji": "✨"
+  },
+  {
+    "id": "fairy_lights",
+    "name": "Fairy Lights",
+    "emoji": "💡"
+  },
+  {
+    "id": "star",
+    "name": "Star",
+    "emoji": "⭐"
+  },
+  {
+    "id": "angel",
+    "name": "Angel",
+    "emoji": "👼"
+  },
+  {
+    "id": "snow",
+    "name": "Snow",
+    "emoji": "❄️"
+  },
+  {
+    "id": "snowman",
+    "name": "Snowman",
+    "emoji": "⛄"
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "emoji": "🥕"
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "emoji": "🍗"
+  },
+  {
+    "id": "stuffing",
+    "name": "Stuffing",
+    "emoji": "🍞"
+  },
+  {
+    "id": "cranberry_sauce",
+    "name": "Cranberry Sauce",
+    "emoji": "🍒"
+  },
+  {
+    "id": "brussels_sprouts",
+    "name": "Brussels Sprouts",
+    "emoji": "🥬"
+  },
+  {
+    "id": "mince_pie",
+    "name": "Mince Pie",
+    "emoji": "🥧"
+  },
+  {
+    "id": "christmas_pudding",
+    "name": "Christmas Pudding",
+    "emoji": "🍮"
+  },
+  {
+    "id": "yule_log",
+    "name": "Yule Log",
+    "emoji": "🪵"
+  },
+  {
+    "id": "gingerbread",
+    "name": "Gingerbread",
+    "emoji": "🍪"
+  },
+  {
+    "id": "candy_cane",
+    "name": "Candy Cane",
+    "emoji": "🍬"
+  },
+  {
+    "id": "sherry",
+    "name": "Sherry",
+    "emoji": "🥃"
+  },
+  {
+    "id": "mulled_wine",
+    "name": "Mulled Wine",
+    "emoji": "🍷"
+  },
+  {
+    "id": "cracker",
+    "name": "Christmas Cracker",
+    "emoji": "🎉"
+  },
+  {
+    "id": "mistletoe",
+    "name": "Mistletoe",
+    "emoji": "🎋"
+  },
+  {
+    "id": "holly",
+    "name": "Holly",
+    "emoji": "🍃"
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "emoji": "🍊"
+  },
+  {
+    "id": "roasted_chestnuts",
+    "name": "Roasted Chestnuts",
+    "emoji": "🌰"
+  },
+  {
+    "id": "festive_wreath",
+    "name": "Festive Wreath",
+    "emoji": "🌿"
+  },
+  {
+    "id": "christmas_song",
+    "name": "Christmas Song",
+    "emoji": "🎶"
+  },
+  {
+    "id": "jingle_bells",
+    "name": "Jingle Bells",
+    "emoji": "🔔"
+  },
+  {
+    "id": "baby_jesus",
+    "name": "Baby Jesus",
+    "emoji": "👶"
+  },
+  {
+    "id": "wise_men",
+    "name": "Wise Men",
+    "emoji": "👑"
+  },
+  {
+    "id": "christmas_film",
+    "name": "Christmas Film",
+    "emoji": "🎞️"
+  },
+  {
+    "id": "polar_express",
+    "name": "The Polar Express",
+    "emoji": "🚂"
+  },
+  {
+    "id": "paper_crown",
+    "name": "Paper Crown",
+    "emoji": "📄"
+  }
+]
