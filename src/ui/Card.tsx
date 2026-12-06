@@ -90,7 +90,9 @@ export function CardFace(props: {
               alt={props.card.emoji}
               draggable={false}
               class={
-                props.small ? "size-6 sm:size-9 short:size-6" : "size-9 sm:size-14 short:size-9"
+                props.small
+                  ? "size-6 sm:size-9 short:size-6 pointer-events-none"
+                  : "size-9 sm:size-14 short:size-9"
               }
             />
           )}
