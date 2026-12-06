@@ -245,7 +245,7 @@ export function Board(props: BoardProps) {
               >
                 <CardFace card={card(id)} small tone={tone()} />
                 <Show when={hoveredNode()?.id === id}>
-                  <Tooltip class="sm:hidden absolute top-full left-1/2 z-10 mt-3 w-max -translate-x-1/2 font-bold">
+                  <Tooltip class="sm:hidden absolute bottom-full left-1/2 z-10 mb-3 w-max -translate-x-1/2 font-bold">
                     {card(id).name}
                   </Tooltip>
                 </Show>
